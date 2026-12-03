@@ -1,0 +1,1768 @@
+{
+  "imagenes": 42,
+  "umbral_original": 0.57,
+  "votos_minimos": 2,
+  "conectividad": 8,
+  "resultados": {
+    "e23_original": {
+      "tp": 1276175,
+      "fp": 898769,
+      "fn": 712252,
+      "recuperados": 0,
+      "recuperados_anotados": 0,
+      "recuperados_fuera_referencia": 0,
+      "precision": 0.5867622338782056,
+      "sensibilidad": 0.6418012831248017,
+      "dice": 0.6130488971556942,
+      "iou": 0.4420119035908889
+    },
+    "consenso_libre": {
+      "tp": 1464033,
+      "fp": 1521423,
+      "fn": 524394,
+      "recuperados": 810512,
+      "recuperados_anotados": 187858,
+      "recuperados_fuera_referencia": 622654,
+      "precision": 0.4903884029776356,
+      "sensibilidad": 0.7362769666676222,
+      "dice": 0.5886881537020473,
+      "iou": 0.4171212444976281
+    },
+    "consenso_conectado": {
+      "tp": 1450422,
+      "fp": 1433498,
+      "fn": 538005,
+      "recuperados": 708976,
+      "recuperados_anotados": 174247,
+      "recuperados_fuera_referencia": 534729,
+      "precision": 0.5029342006713085,
+      "sensibilidad": 0.7294318574430945,
+      "dice": 0.5953689258995716,
+      "iou": 0.4238614230294352
+    }
+  },
+  "por_imagen": [
+    {
+      "imagen": "047e5b0e-1eba6db2-8449-4040-b93d-3a69b30070ff_A3_05_05_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 25397,
+          "fp": 25595,
+          "fn": 30309,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.49805851898336995,
+          "sensibilidad": 0.45591139195059777,
+          "dice": 0.476053909164183,
+          "iou": 0.3123823815205225
+        },
+        "consenso_libre": {
+          "tp": 31433,
+          "fp": 39463,
+          "fn": 24273,
+          "recuperados": 19904,
+          "recuperados_anotados": 6036,
+          "recuperados_fuera_referencia": 13868,
+          "precision": 0.4433677499435793,
+          "sensibilidad": 0.5642659677593078,
+          "dice": 0.4965640353232966,
+          "iou": 0.3302861225819332
+        },
+        "consenso_conectado": {
+          "tp": 27380,
+          "fp": 33148,
+          "fn": 28326,
+          "recuperados": 9536,
+          "recuperados_anotados": 1983,
+          "recuperados_fuera_referencia": 7553,
+          "precision": 0.45235263018768174,
+          "sensibilidad": 0.4915089936452088,
+          "dice": 0.4711186055715195,
+          "iou": 0.3081459472843091
+        }
+      }
+    },
+    {
+      "imagen": "1507ad63-d58ccaa3-12bd-4a58-ac75-6c90482cc329_A2_02_05_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 38042,
+          "fp": 18678,
+          "fn": 5335,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.6706981664315937,
+          "sensibilidad": 0.8770085529197501,
+          "dice": 0.7601027003806308,
+          "iou": 0.613036822173878
+        },
+        "consenso_libre": {
+          "tp": 40790,
+          "fp": 39578,
+          "fn": 2587,
+          "recuperados": 23648,
+          "recuperados_anotados": 2748,
+          "recuperados_fuera_referencia": 20900,
+          "precision": 0.5075403145530559,
+          "sensibilidad": 0.940360098669802,
+          "dice": 0.6592589599579781,
+          "iou": 0.4917123741787716
+        },
+        "consenso_conectado": {
+          "tp": 40790,
+          "fp": 39578,
+          "fn": 2587,
+          "recuperados": 23648,
+          "recuperados_anotados": 2748,
+          "recuperados_fuera_referencia": 20900,
+          "precision": 0.5075403145530559,
+          "sensibilidad": 0.940360098669802,
+          "dice": 0.6592589599579781,
+          "iou": 0.4917123741787716
+        }
+      }
+    },
+    {
+      "imagen": "1c2ebfc5-d62536a3-1443-496e-a189-0c39acfa33eb_B2_02_02_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": null,
+          "sensibilidad": null,
+          "dice": null,
+          "iou": null
+        },
+        "consenso_libre": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": null,
+          "sensibilidad": null,
+          "dice": null,
+          "iou": null
+        },
+        "consenso_conectado": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": null,
+          "sensibilidad": null,
+          "dice": null,
+          "iou": null
+        }
+      }
+    },
+    {
+      "imagen": "21d44027-1eba6db2-8449-4040-b93d-3a69b30070ff_A3_04_06_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 69476,
+          "fp": 26460,
+          "fn": 71152,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.7241911274182788,
+          "sensibilidad": 0.4940410160138806,
+          "dice": 0.587375932094486,
+          "iou": 0.4158048453509528
+        },
+        "consenso_libre": {
+          "tp": 76957,
+          "fp": 38307,
+          "fn": 63671,
+          "recuperados": 19328,
+          "recuperados_anotados": 7481,
+          "recuperados_fuera_referencia": 11847,
+          "precision": 0.6676585924486397,
+          "sensibilidad": 0.547238103364906,
+          "dice": 0.6014803120066278,
+          "iou": 0.43008354989241904
+        },
+        "consenso_conectado": {
+          "tp": 75693,
+          "fp": 32579,
+          "fn": 64935,
+          "recuperados": 12336,
+          "recuperados_anotados": 6217,
+          "recuperados_fuera_referencia": 6119,
+          "precision": 0.6991004137727206,
+          "sensibilidad": 0.5382498506698524,
+          "dice": 0.6082201687424669,
+          "iou": 0.4370088968690642
+        }
+      }
+    },
+    {
+      "imagen": "2431c34b-2ab5ac69-bc0f-4173-a326-cc1fecc40538_A2_02_04_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 68815,
+          "fp": 34833,
+          "fn": 35246,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.6639298394566224,
+          "sensibilidad": 0.6612948174628343,
+          "dice": 0.6626097087752577,
+          "iou": 0.4954497674485579
+        },
+        "consenso_libre": {
+          "tp": 76550,
+          "fp": 66730,
+          "fn": 27511,
+          "recuperados": 39632,
+          "recuperados_anotados": 7735,
+          "recuperados_fuera_referencia": 31897,
+          "precision": 0.5342685650474596,
+          "sensibilidad": 0.7356262192367938,
+          "dice": 0.6189835085974424,
+          "iou": 0.448208629260324
+        },
+        "consenso_conectado": {
+          "tp": 76550,
+          "fp": 66730,
+          "fn": 27511,
+          "recuperados": 39632,
+          "recuperados_anotados": 7735,
+          "recuperados_fuera_referencia": 31897,
+          "precision": 0.5342685650474596,
+          "sensibilidad": 0.7356262192367938,
+          "dice": 0.6189835085974424,
+          "iou": 0.448208629260324
+        }
+      }
+    },
+    {
+      "imagen": "341a9fed-30099d5a-1025-45ed-8700-536dea0ebb9c_A2_03_06_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 22803,
+          "fp": 10045,
+          "fn": 1411,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.6941975158304919,
+          "sensibilidad": 0.9417279259932271,
+          "dice": 0.7992359188251376,
+          "iou": 0.6656061181003532
+        },
+        "consenso_libre": {
+          "tp": 22979,
+          "fp": 13501,
+          "fn": 1235,
+          "recuperados": 3632,
+          "recuperados_anotados": 176,
+          "recuperados_fuera_referencia": 3456,
+          "precision": 0.629906798245614,
+          "sensibilidad": 0.9489964483356735,
+          "dice": 0.7572082907700926,
+          "iou": 0.6092801272703169
+        },
+        "consenso_conectado": {
+          "tp": 22979,
+          "fp": 11341,
+          "fn": 1235,
+          "recuperados": 1472,
+          "recuperados_anotados": 176,
+          "recuperados_fuera_referencia": 1296,
+          "precision": 0.669551282051282,
+          "sensibilidad": 0.9489964483356735,
+          "dice": 0.7851505108142276,
+          "iou": 0.6462944733511461
+        }
+      }
+    },
+    {
+      "imagen": "352e3276-d62536a3-1443-496e-a189-0c39acfa33eb_B2_03_03_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": null,
+          "sensibilidad": null,
+          "dice": null,
+          "iou": null
+        },
+        "consenso_libre": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": null,
+          "sensibilidad": null,
+          "dice": null,
+          "iou": null
+        },
+        "consenso_conectado": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": null,
+          "sensibilidad": null,
+          "dice": null,
+          "iou": null
+        }
+      }
+    },
+    {
+      "imagen": "3aebb32e-1eba6db2-8449-4040-b93d-3a69b30070ff_B3_03_02_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 15056,
+          "fp": 18848,
+          "fn": 30014,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.4440773949976404,
+          "sensibilidad": 0.33405813179498556,
+          "dice": 0.38129004482487905,
+          "iou": 0.23555180074470417
+        },
+        "consenso_libre": {
+          "tp": 16734,
+          "fp": 27890,
+          "fn": 28336,
+          "recuperados": 10720,
+          "recuperados_anotados": 1678,
+          "recuperados_fuera_referencia": 9042,
+          "precision": 0.375,
+          "sensibilidad": 0.37128910583536723,
+          "dice": 0.3731353267777109,
+          "iou": 0.22935855263157895
+        },
+        "consenso_conectado": {
+          "tp": 16542,
+          "fp": 26658,
+          "fn": 28528,
+          "recuperados": 9296,
+          "recuperados_anotados": 1486,
+          "recuperados_fuera_referencia": 7810,
+          "precision": 0.3829166666666667,
+          "sensibilidad": 0.3670290658974928,
+          "dice": 0.37480457686643254,
+          "iou": 0.23062123577961186
+        }
+      }
+    },
+    {
+      "imagen": "3f085ddc-30099d5a-1025-45ed-8700-536dea0ebb9c_A2_03_05_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 86856,
+          "fp": 25800,
+          "fn": 14667,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.7709842351938645,
+          "sensibilidad": 0.8555302739280755,
+          "dice": 0.8110599078341014,
+          "iou": 0.6821705426356589
+        },
+        "consenso_libre": {
+          "tp": 93012,
+          "fp": 43020,
+          "fn": 8511,
+          "recuperados": 23376,
+          "recuperados_anotados": 6156,
+          "recuperados_fuera_referencia": 17220,
+          "precision": 0.6837508821453776,
+          "sensibilidad": 0.9161667799414911,
+          "dice": 0.7830776030813916,
+          "iou": 0.6434901724746269
+        },
+        "consenso_conectado": {
+          "tp": 93012,
+          "fp": 41836,
+          "fn": 8511,
+          "recuperados": 22192,
+          "recuperados_anotados": 6156,
+          "recuperados_fuera_referencia": 16036,
+          "precision": 0.6897543901281443,
+          "sensibilidad": 0.9161667799414911,
+          "dice": 0.7870000973046609,
+          "iou": 0.6488047489170544
+        }
+      }
+    },
+    {
+      "imagen": "421715f2-d58ccaa3-12bd-4a58-ac75-6c90482cc329_A2_03_03_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 33517,
+          "fp": 33027,
+          "fn": 5460,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.5036817744650156,
+          "sensibilidad": 0.8599173871770531,
+          "dice": 0.6352669136949043,
+          "iou": 0.4654880284428643
+        },
+        "consenso_libre": {
+          "tp": 34284,
+          "fp": 43476,
+          "fn": 4693,
+          "recuperados": 11216,
+          "recuperados_anotados": 767,
+          "recuperados_fuera_referencia": 10449,
+          "precision": 0.44089506172839504,
+          "sensibilidad": 0.8795956589783719,
+          "dice": 0.5873716131132375,
+          "iou": 0.41580051665797485
+        },
+        "consenso_conectado": {
+          "tp": 34284,
+          "fp": 43476,
+          "fn": 4693,
+          "recuperados": 11216,
+          "recuperados_anotados": 767,
+          "recuperados_fuera_referencia": 10449,
+          "precision": 0.44089506172839504,
+          "sensibilidad": 0.8795956589783719,
+          "dice": 0.5873716131132375,
+          "iou": 0.41580051665797485
+        }
+      }
+    },
+    {
+      "imagen": "4781fa30-30099d5a-1025-45ed-8700-536dea0ebb9c_A2_02_04_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 14091,
+          "fp": 5973,
+          "fn": 5088,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.7023026315789473,
+          "sensibilidad": 0.7347098388862818,
+          "dice": 0.7181408149224066,
+          "iou": 0.5602337786259542
+        },
+        "consenso_libre": {
+          "tp": 15399,
+          "fp": 7865,
+          "fn": 3780,
+          "recuperados": 3200,
+          "recuperados_anotados": 1308,
+          "recuperados_fuera_referencia": 1892,
+          "precision": 0.6619240027510316,
+          "sensibilidad": 0.8029094321914594,
+          "dice": 0.7256320241264755,
+          "iou": 0.5694054134003845
+        },
+        "consenso_conectado": {
+          "tp": 15399,
+          "fp": 7865,
+          "fn": 3780,
+          "recuperados": 3200,
+          "recuperados_anotados": 1308,
+          "recuperados_fuera_referencia": 1892,
+          "precision": 0.6619240027510316,
+          "sensibilidad": 0.8029094321914594,
+          "dice": 0.7256320241264755,
+          "iou": 0.5694054134003845
+        }
+      }
+    },
+    {
+      "imagen": "493e7d1a-d58ccaa3-12bd-4a58-ac75-6c90482cc329_A2_04_04_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 18032,
+          "fp": 8528,
+          "fn": 33395,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.6789156626506024,
+          "sensibilidad": 0.35063293600637796,
+          "dice": 0.46243604703347996,
+          "iou": 0.300758902510216
+        },
+        "consenso_libre": {
+          "tp": 37885,
+          "fp": 20803,
+          "fn": 13542,
+          "recuperados": 32128,
+          "recuperados_anotados": 19853,
+          "recuperados_fuera_referencia": 12275,
+          "precision": 0.645532306434024,
+          "sensibilidad": 0.7366752873004453,
+          "dice": 0.6880988057939427,
+          "iou": 0.5245050533019521
+        },
+        "consenso_conectado": {
+          "tp": 37885,
+          "fp": 20803,
+          "fn": 13542,
+          "recuperados": 32128,
+          "recuperados_anotados": 19853,
+          "recuperados_fuera_referencia": 12275,
+          "precision": 0.645532306434024,
+          "sensibilidad": 0.7366752873004453,
+          "dice": 0.6880988057939427,
+          "iou": 0.5245050533019521
+        }
+      }
+    },
+    {
+      "imagen": "52f898da-d58ccaa3-12bd-4a58-ac75-6c90482cc329_A2_03_04_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 37158,
+          "fp": 41002,
+          "fn": 6272,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.47540941658137154,
+          "sensibilidad": 0.8555836979046741,
+          "dice": 0.6112015790772267,
+          "iou": 0.440093803297328
+        },
+        "consenso_libre": {
+          "tp": 41242,
+          "fp": 98070,
+          "fn": 2188,
+          "recuperados": 61152,
+          "recuperados_anotados": 4084,
+          "recuperados_fuera_referencia": 57068,
+          "precision": 0.2960405420925692,
+          "sensibilidad": 0.9496200782868984,
+          "dice": 0.4513685961628963,
+          "iou": 0.2914628975265018
+        },
+        "consenso_conectado": {
+          "tp": 41242,
+          "fp": 92662,
+          "fn": 2188,
+          "recuperados": 55744,
+          "recuperados_anotados": 4084,
+          "recuperados_fuera_referencia": 51660,
+          "precision": 0.3079967738081013,
+          "sensibilidad": 0.9496200782868984,
+          "dice": 0.4651335897233469,
+          "iou": 0.3030449989712841
+        }
+      }
+    },
+    {
+      "imagen": "581ce914-30099d5a-1025-45ed-8700-536dea0ebb9c_A2_02_05_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 111442,
+          "fp": 39982,
+          "fn": 28182,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.7359599535080305,
+          "sensibilidad": 0.7981579098149315,
+          "dice": 0.7657980814161238,
+          "iou": 0.6204803848423772
+        },
+        "consenso_libre": {
+          "tp": 123827,
+          "fp": 106877,
+          "fn": 15797,
+          "recuperados": 79280,
+          "recuperados_anotados": 12385,
+          "recuperados_fuera_referencia": 66895,
+          "precision": 0.5367353838685068,
+          "sensibilidad": 0.8868604251418094,
+          "dice": 0.6687423041195912,
+          "iou": 0.5023387329057488
+        },
+        "consenso_conectado": {
+          "tp": 122675,
+          "fp": 96637,
+          "fn": 16949,
+          "recuperados": 67888,
+          "recuperados_anotados": 11233,
+          "recuperados_fuera_referencia": 56655,
+          "precision": 0.559362916757861,
+          "sensibilidad": 0.8786096946083768,
+          "dice": 0.6835480419907727,
+          "iou": 0.5192350832342197
+        }
+      }
+    },
+    {
+      "imagen": "583f02df-30099d5a-1025-45ed-8700-536dea0ebb9c_A2_04_04_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 25762,
+          "fp": 17998,
+          "fn": 9633,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.5887111517367459,
+          "sensibilidad": 0.7278429156660545,
+          "dice": 0.6509253995325627,
+          "iou": 0.4824977056917574
+        },
+        "consenso_libre": {
+          "tp": 27006,
+          "fp": 26034,
+          "fn": 8389,
+          "recuperados": 9280,
+          "recuperados_anotados": 1244,
+          "recuperados_fuera_referencia": 8036,
+          "precision": 0.5091628959276018,
+          "sensibilidad": 0.7629891227574516,
+          "dice": 0.6107536608808729,
+          "iou": 0.43962949095703985
+        },
+        "consenso_conectado": {
+          "tp": 26862,
+          "fp": 23010,
+          "fn": 8533,
+          "recuperados": 6112,
+          "recuperados_anotados": 1100,
+          "recuperados_fuera_referencia": 5012,
+          "precision": 0.538618864292589,
+          "sensibilidad": 0.7589207515185761,
+          "dice": 0.6300679043475201,
+          "iou": 0.4599263761664241
+        }
+      }
+    },
+    {
+      "imagen": "6713e5a9-d58ccaa3-12bd-4a58-ac75-6c90482cc329_A2_02_06_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": null,
+          "sensibilidad": null,
+          "dice": null,
+          "iou": null
+        },
+        "consenso_libre": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": null,
+          "sensibilidad": null,
+          "dice": null,
+          "iou": null
+        },
+        "consenso_conectado": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": null,
+          "sensibilidad": null,
+          "dice": null,
+          "iou": null
+        }
+      }
+    },
+    {
+      "imagen": "6bfa4a27-2ab5ac69-bc0f-4173-a326-cc1fecc40538_A2_02_06_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 27255,
+          "fp": 5369,
+          "fn": 9902,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.8354279058361942,
+          "sensibilidad": 0.7335091638183923,
+          "dice": 0.7811581949241198,
+          "iou": 0.6409020364012604
+        },
+        "consenso_libre": {
+          "tp": 30920,
+          "fp": 6904,
+          "fn": 6237,
+          "recuperados": 5200,
+          "recuperados_anotados": 3665,
+          "recuperados_fuera_referencia": 1535,
+          "precision": 0.8174703891708968,
+          "sensibilidad": 0.8321446833705628,
+          "dice": 0.8247422680412371,
+          "iou": 0.7017543859649122
+        },
+        "consenso_conectado": {
+          "tp": 30920,
+          "fp": 6904,
+          "fn": 6237,
+          "recuperados": 5200,
+          "recuperados_anotados": 3665,
+          "recuperados_fuera_referencia": 1535,
+          "precision": 0.8174703891708968,
+          "sensibilidad": 0.8321446833705628,
+          "dice": 0.8247422680412371,
+          "iou": 0.7017543859649122
+        }
+      }
+    },
+    {
+      "imagen": "6f74ff9a-1eba6db2-8449-4040-b93d-3a69b30070ff_B3_02_04_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 62561,
+          "fp": 28735,
+          "fn": 26233,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.6852545566070802,
+          "sensibilidad": 0.7045633713989684,
+          "dice": 0.6947748348048198,
+          "iou": 0.5323026657250551
+        },
+        "consenso_libre": {
+          "tp": 66352,
+          "fp": 43840,
+          "fn": 22442,
+          "recuperados": 18896,
+          "recuperados_anotados": 3791,
+          "recuperados_fuera_referencia": 15105,
+          "precision": 0.6021489763322201,
+          "sensibilidad": 0.7472576975921796,
+          "dice": 0.6669011890283738,
+          "iou": 0.5002638840719574
+        },
+        "consenso_conectado": {
+          "tp": 66352,
+          "fp": 43808,
+          "fn": 22442,
+          "recuperados": 18864,
+          "recuperados_anotados": 3791,
+          "recuperados_fuera_referencia": 15073,
+          "precision": 0.602323892519971,
+          "sensibilidad": 0.7472576975921796,
+          "dice": 0.6670084542155473,
+          "iou": 0.5003846095835659
+        }
+      }
+    },
+    {
+      "imagen": "733546d9-d62536a3-1443-496e-a189-0c39acfa33eb_B2_04_05_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": null,
+          "sensibilidad": null,
+          "dice": null,
+          "iou": null
+        },
+        "consenso_libre": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": null,
+          "sensibilidad": null,
+          "dice": null,
+          "iou": null
+        },
+        "consenso_conectado": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": null,
+          "sensibilidad": null,
+          "dice": null,
+          "iou": null
+        }
+      }
+    },
+    {
+      "imagen": "747a691b-d62536a3-1443-496e-a189-0c39acfa33eb_B2_02_05_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": null,
+          "sensibilidad": null,
+          "dice": null,
+          "iou": null
+        },
+        "consenso_libre": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": null,
+          "sensibilidad": null,
+          "dice": null,
+          "iou": null
+        },
+        "consenso_conectado": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": null,
+          "sensibilidad": null,
+          "dice": null,
+          "iou": null
+        }
+      }
+    },
+    {
+      "imagen": "75803e92-1eba6db2-8449-4040-b93d-3a69b30070ff_B3_03_06_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 30711,
+          "fp": 16441,
+          "fn": 4420,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.6513191381065491,
+          "sensibilidad": 0.8741851925649711,
+          "dice": 0.7464725398928089,
+          "iou": 0.5954975568137749
+        },
+        "consenso_libre": {
+          "tp": 31754,
+          "fp": 23318,
+          "fn": 3377,
+          "recuperados": 7920,
+          "recuperados_anotados": 1043,
+          "recuperados_fuera_referencia": 6877,
+          "precision": 0.5765906449738524,
+          "sensibilidad": 0.9038740713330108,
+          "dice": 0.7040564061062271,
+          "iou": 0.5432770449451658
+        },
+        "consenso_conectado": {
+          "tp": 31754,
+          "fp": 23222,
+          "fn": 3377,
+          "recuperados": 7824,
+          "recuperados_anotados": 1043,
+          "recuperados_fuera_referencia": 6781,
+          "precision": 0.5775974970896391,
+          "sensibilidad": 0.9038740713330108,
+          "dice": 0.7048065078184824,
+          "iou": 0.5441708224084452
+        }
+      }
+    },
+    {
+      "imagen": "7b06026e-d58ccaa3-12bd-4a58-ac75-6c90482cc329_A2_04_03_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 11482,
+          "fp": 14966,
+          "fn": 1586,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.43413490623109496,
+          "sensibilidad": 0.8786348331802877,
+          "dice": 0.581131693491244,
+          "iou": 0.40957408860669187
+        },
+        "consenso_libre": {
+          "tp": 11514,
+          "fp": 16854,
+          "fn": 1554,
+          "recuperados": 1920,
+          "recuperados_anotados": 32,
+          "recuperados_fuera_referencia": 1888,
+          "precision": 0.4058798646362098,
+          "sensibilidad": 0.8810835629017447,
+          "dice": 0.5557486243845932,
+          "iou": 0.38480048125125327
+        },
+        "consenso_conectado": {
+          "tp": 11514,
+          "fp": 16854,
+          "fn": 1554,
+          "recuperados": 1920,
+          "recuperados_anotados": 32,
+          "recuperados_fuera_referencia": 1888,
+          "precision": 0.4058798646362098,
+          "sensibilidad": 0.8810835629017447,
+          "dice": 0.5557486243845932,
+          "iou": 0.38480048125125327
+        }
+      }
+    },
+    {
+      "imagen": "80225825-2ab5ac69-bc0f-4173-a326-cc1fecc40538_A2_03_05_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 90688,
+          "fp": 67792,
+          "fn": 62345,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.57223624432105,
+          "sensibilidad": 0.5926042095495743,
+          "dice": 0.582242153617987,
+          "iou": 0.4106781387976905
+        },
+        "consenso_libre": {
+          "tp": 123282,
+          "fp": 118270,
+          "fn": 29751,
+          "recuperados": 83072,
+          "recuperados_anotados": 32594,
+          "recuperados_fuera_referencia": 50478,
+          "precision": 0.510374577730675,
+          "sensibilidad": 0.8055909509713591,
+          "dice": 0.6248691663393185,
+          "iou": 0.4544070651633045
+        },
+        "consenso_conectado": {
+          "tp": 123282,
+          "fp": 118270,
+          "fn": 29751,
+          "recuperados": 83072,
+          "recuperados_anotados": 32594,
+          "recuperados_fuera_referencia": 50478,
+          "precision": 0.510374577730675,
+          "sensibilidad": 0.8055909509713591,
+          "dice": 0.6248691663393185,
+          "iou": 0.4544070651633045
+        }
+      }
+    },
+    {
+      "imagen": "8a619b51-1eba6db2-8449-4040-b93d-3a69b30070ff_A3_02_06_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 38762,
+          "fp": 26150,
+          "fn": 28823,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.5971469065812176,
+          "sensibilidad": 0.5735296293556262,
+          "dice": 0.5851000400009057,
+          "iou": 0.4135274977329706
+        },
+        "consenso_libre": {
+          "tp": 43256,
+          "fp": 34568,
+          "fn": 24329,
+          "recuperados": 12912,
+          "recuperados_anotados": 4494,
+          "recuperados_fuera_referencia": 8418,
+          "precision": 0.5558182565789473,
+          "sensibilidad": 0.6400236738921359,
+          "dice": 0.594956295690088,
+          "iou": 0.42344326647283975
+        },
+        "consenso_conectado": {
+          "tp": 43256,
+          "fp": 34424,
+          "fn": 24329,
+          "recuperados": 12768,
+          "recuperados_anotados": 4494,
+          "recuperados_fuera_referencia": 8274,
+          "precision": 0.5568486096807415,
+          "sensibilidad": 0.6400236738921359,
+          "dice": 0.5955460709737377,
+          "iou": 0.4240410159887853
+        }
+      }
+    },
+    {
+      "imagen": "9da2cb2b-30099d5a-1025-45ed-8700-536dea0ebb9c_A2_03_04_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 27145,
+          "fp": 37063,
+          "fn": 11566,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.4227666334413157,
+          "sensibilidad": 0.7012218749192736,
+          "dice": 0.5275022104761997,
+          "iou": 0.3582363343627102
+        },
+        "consenso_libre": {
+          "tp": 36807,
+          "fp": 101417,
+          "fn": 1904,
+          "recuperados": 74016,
+          "recuperados_anotados": 9662,
+          "recuperados_fuera_referencia": 64354,
+          "precision": 0.2662851603194814,
+          "sensibilidad": 0.9508150138203612,
+          "dice": 0.4160510922090033,
+          "iou": 0.2626669901804065
+        },
+        "consenso_conectado": {
+          "tp": 36807,
+          "fp": 81145,
+          "fn": 1904,
+          "recuperados": 53744,
+          "recuperados_anotados": 9662,
+          "recuperados_fuera_referencia": 44082,
+          "precision": 0.3120506646771568,
+          "sensibilidad": 0.9508150138203612,
+          "dice": 0.4698875931138814,
+          "iou": 0.3070935122146576
+        }
+      }
+    },
+    {
+      "imagen": "a74f0d54-30099d5a-1025-45ed-8700-536dea0ebb9c_A2_02_06_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 12865,
+          "fp": 2303,
+          "fn": 1398,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.848167194092827,
+          "sensibilidad": 0.9019841548061418,
+          "dice": 0.874248241649961,
+          "iou": 0.7765906072678981
+        },
+        "consenso_libre": {
+          "tp": 13229,
+          "fp": 4147,
+          "fn": 1034,
+          "recuperados": 2208,
+          "recuperados_anotados": 364,
+          "recuperados_fuera_referencia": 1844,
+          "precision": 0.7613374769797422,
+          "sensibilidad": 0.9275047325247143,
+          "dice": 0.8362464047536269,
+          "iou": 0.7185768604019555
+        },
+        "consenso_conectado": {
+          "tp": 13229,
+          "fp": 3651,
+          "fn": 1034,
+          "recuperados": 1712,
+          "recuperados_anotados": 364,
+          "recuperados_fuera_referencia": 1348,
+          "precision": 0.7837085308056873,
+          "sensibilidad": 0.9275047325247143,
+          "dice": 0.8495649102527053,
+          "iou": 0.7384727029139221
+        }
+      }
+    },
+    {
+      "imagen": "ab885840-2ab5ac69-bc0f-4173-a326-cc1fecc40538_A2_02_05_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 74308,
+          "fp": 72860,
+          "fn": 52019,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.5049195477277669,
+          "sensibilidad": 0.5882194621893974,
+          "dice": 0.5433956745095888,
+          "iou": 0.3730564745691235
+        },
+        "consenso_libre": {
+          "tp": 84272,
+          "fp": 122096,
+          "fn": 42055,
+          "recuperados": 59200,
+          "recuperados_anotados": 9964,
+          "recuperados_fuera_referencia": 49236,
+          "precision": 0.4083578849434021,
+          "sensibilidad": 0.6670941287294087,
+          "dice": 0.5066021431040443,
+          "iou": 0.3392278492732154
+        },
+        "consenso_conectado": {
+          "tp": 84272,
+          "fp": 115600,
+          "fn": 42055,
+          "recuperados": 52704,
+          "recuperados_anotados": 9964,
+          "recuperados_fuera_referencia": 42740,
+          "precision": 0.42162984309958373,
+          "sensibilidad": 0.6670941287294087,
+          "dice": 0.5166907317312438,
+          "iou": 0.3483364816659571
+        }
+      }
+    },
+    {
+      "imagen": "ab89c0e5-1eba6db2-8449-4040-b93d-3a69b30070ff_B3_03_04_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 19556,
+          "fp": 11836,
+          "fn": 10231,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.6229612640163099,
+          "sensibilidad": 0.6565280155772653,
+          "dice": 0.6393043364553196,
+          "iou": 0.4698363885351849
+        },
+        "consenso_libre": {
+          "tp": 21962,
+          "fp": 19894,
+          "fn": 7825,
+          "recuperados": 10464,
+          "recuperados_anotados": 2406,
+          "recuperados_fuera_referencia": 8058,
+          "precision": 0.52470374617737,
+          "sensibilidad": 0.7373015073689865,
+          "dice": 0.6130954873469844,
+          "iou": 0.4420603450011071
+        },
+        "consenso_conectado": {
+          "tp": 20142,
+          "fp": 19090,
+          "fn": 9645,
+          "recuperados": 7840,
+          "recuperados_anotados": 586,
+          "recuperados_fuera_referencia": 7254,
+          "precision": 0.5134074225122349,
+          "sensibilidad": 0.6762010272937858,
+          "dice": 0.583665367507498,
+          "iou": 0.4120956687194386
+        }
+      }
+    },
+    {
+      "imagen": "b223a2fc-2ab5ac69-bc0f-4173-a326-cc1fecc40538_A2_04_04_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 20363,
+          "fp": 53397,
+          "fn": 6851,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.27607104121475057,
+          "sensibilidad": 0.7482545748511795,
+          "dice": 0.40333155069621884,
+          "iou": 0.25260820483556834
+        },
+        "consenso_libre": {
+          "tp": 21215,
+          "fp": 56209,
+          "fn": 5999,
+          "recuperados": 3664,
+          "recuperados_anotados": 852,
+          "recuperados_fuera_referencia": 2812,
+          "precision": 0.27401064269477166,
+          "sensibilidad": 0.7795619901521276,
+          "dice": 0.40549322425887346,
+          "iou": 0.25430636634980763
+        },
+        "consenso_conectado": {
+          "tp": 21215,
+          "fp": 56145,
+          "fn": 5999,
+          "recuperados": 3600,
+          "recuperados_anotados": 852,
+          "recuperados_fuera_referencia": 2748,
+          "precision": 0.27423733195449845,
+          "sensibilidad": 0.7795619901521276,
+          "dice": 0.4057413888729512,
+          "iou": 0.25450161350304107
+        }
+      }
+    },
+    {
+      "imagen": "bc08d8b8-30099d5a-1025-45ed-8700-536dea0ebb9c_A2_03_03_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 25104,
+          "fp": 39984,
+          "fn": 9709,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.38569321533923306,
+          "sensibilidad": 0.7211099301984891,
+          "dice": 0.5025775517762585,
+          "iou": 0.33562843429549316
+        },
+        "consenso_libre": {
+          "tp": 26515,
+          "fp": 55165,
+          "fn": 8298,
+          "recuperados": 16592,
+          "recuperados_anotados": 1411,
+          "recuperados_fuera_referencia": 15181,
+          "precision": 0.32462047012732614,
+          "sensibilidad": 0.7616407663803751,
+          "dice": 0.45522048535105114,
+          "iou": 0.29468314476872126
+        },
+        "consenso_conectado": {
+          "tp": 26515,
+          "fp": 55165,
+          "fn": 8298,
+          "recuperados": 16592,
+          "recuperados_anotados": 1411,
+          "recuperados_fuera_referencia": 15181,
+          "precision": 0.32462047012732614,
+          "sensibilidad": 0.7616407663803751,
+          "dice": 0.45522048535105114,
+          "iou": 0.29468314476872126
+        }
+      }
+    },
+    {
+      "imagen": "c0b12386-2ab5ac69-bc0f-4173-a326-cc1fecc40538_A2_03_04_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 53180,
+          "fp": 20132,
+          "fn": 29470,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.7253928415539066,
+          "sensibilidad": 0.6434361766485178,
+          "dice": 0.6819609904976853,
+          "iou": 0.5174057714385787
+        },
+        "consenso_libre": {
+          "tp": 55847,
+          "fp": 62393,
+          "fn": 26803,
+          "recuperados": 44928,
+          "recuperados_anotados": 2667,
+          "recuperados_fuera_referencia": 42261,
+          "precision": 0.47231901217861977,
+          "sensibilidad": 0.6757047791893527,
+          "dice": 0.5559958186071979,
+          "iou": 0.3850375405914108
+        },
+        "consenso_conectado": {
+          "tp": 55847,
+          "fp": 57513,
+          "fn": 26803,
+          "recuperados": 40048,
+          "recuperados_anotados": 2667,
+          "recuperados_fuera_referencia": 37381,
+          "precision": 0.49265172900494003,
+          "sensibilidad": 0.6757047791893527,
+          "dice": 0.5698382735574715,
+          "iou": 0.3984432410835955
+        }
+      }
+    },
+    {
+      "imagen": "c67cf0c2-2ab5ac69-bc0f-4173-a326-cc1fecc40538_A2_02_03_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 1307,
+          "fp": 229,
+          "fn": 690,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.8509114583333334,
+          "sensibilidad": 0.6544817225838758,
+          "dice": 0.7398811208604585,
+          "iou": 0.587151841868823
+        },
+        "consenso_libre": {
+          "tp": 1343,
+          "fp": 257,
+          "fn": 654,
+          "recuperados": 64,
+          "recuperados_anotados": 36,
+          "recuperados_fuera_referencia": 28,
+          "precision": 0.839375,
+          "sensibilidad": 0.6725087631447171,
+          "dice": 0.7467333889352238,
+          "iou": 0.595829636202307
+        },
+        "consenso_conectado": {
+          "tp": 1343,
+          "fp": 257,
+          "fn": 654,
+          "recuperados": 64,
+          "recuperados_anotados": 36,
+          "recuperados_fuera_referencia": 28,
+          "precision": 0.839375,
+          "sensibilidad": 0.6725087631447171,
+          "dice": 0.7467333889352238,
+          "iou": 0.595829636202307
+        }
+      }
+    },
+    {
+      "imagen": "c89fec27-2ab5ac69-bc0f-4173-a326-cc1fecc40538_A2_04_05_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 6340,
+          "fp": 10236,
+          "fn": 849,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.382480694980695,
+          "sensibilidad": 0.8819029072193629,
+          "dice": 0.5335577529981065,
+          "iou": 0.363845050215208
+        },
+        "consenso_libre": {
+          "tp": 6412,
+          "fp": 11524,
+          "fn": 777,
+          "recuperados": 1360,
+          "recuperados_anotados": 72,
+          "recuperados_fuera_referencia": 1288,
+          "precision": 0.35749330954504904,
+          "sensibilidad": 0.8919182083739046,
+          "dice": 0.510407960199005,
+          "iou": 0.3426494950034735
+        },
+        "consenso_conectado": {
+          "tp": 6412,
+          "fp": 11524,
+          "fn": 777,
+          "recuperados": 1360,
+          "recuperados_anotados": 72,
+          "recuperados_fuera_referencia": 1288,
+          "precision": 0.35749330954504904,
+          "sensibilidad": 0.8919182083739046,
+          "dice": 0.510407960199005,
+          "iou": 0.3426494950034735
+        }
+      }
+    },
+    {
+      "imagen": "d03bf397-1eba6db2-8449-4040-b93d-3a69b30070ff_B3_02_03_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 20165,
+          "fp": 20315,
+          "fn": 10293,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.49814723320158105,
+          "sensibilidad": 0.6620592291023705,
+          "dice": 0.5685246271391919,
+          "iou": 0.39715990782502514
+        },
+        "consenso_libre": {
+          "tp": 21709,
+          "fp": 22723,
+          "fn": 8749,
+          "recuperados": 3952,
+          "recuperados_anotados": 1544,
+          "recuperados_fuera_referencia": 2408,
+          "precision": 0.4885893050054015,
+          "sensibilidad": 0.7127519863418478,
+          "dice": 0.5797569768994525,
+          "iou": 0.4082096989526335
+        },
+        "consenso_conectado": {
+          "tp": 21709,
+          "fp": 22371,
+          "fn": 8749,
+          "recuperados": 3600,
+          "recuperados_anotados": 1544,
+          "recuperados_fuera_referencia": 2056,
+          "precision": 0.49249092558983665,
+          "sensibilidad": 0.7127519863418478,
+          "dice": 0.5824948348493386,
+          "iou": 0.41092960305892595
+        }
+      }
+    },
+    {
+      "imagen": "d371b235-1eba6db2-8449-4040-b93d-3a69b30070ff_A3_04_03_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 16389,
+          "fp": 11547,
+          "fn": 8368,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.5866623711340206,
+          "sensibilidad": 0.6619945873894252,
+          "dice": 0.6220560605773063,
+          "iou": 0.4514378580872631
+        },
+        "consenso_libre": {
+          "tp": 16839,
+          "fp": 15465,
+          "fn": 7918,
+          "recuperados": 4368,
+          "recuperados_anotados": 450,
+          "recuperados_fuera_referencia": 3918,
+          "precision": 0.5212667161961367,
+          "sensibilidad": 0.6801712646928142,
+          "dice": 0.5902104765075972,
+          "iou": 0.418651484262344
+        },
+        "consenso_conectado": {
+          "tp": 16839,
+          "fp": 15465,
+          "fn": 7918,
+          "recuperados": 4368,
+          "recuperados_anotados": 450,
+          "recuperados_fuera_referencia": 3918,
+          "precision": 0.5212667161961367,
+          "sensibilidad": 0.6801712646928142,
+          "dice": 0.5902104765075972,
+          "iou": 0.418651484262344
+        }
+      }
+    },
+    {
+      "imagen": "d5b1620e-2ab5ac69-bc0f-4173-a326-cc1fecc40538_A2_03_03_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 20612,
+          "fp": 50668,
+          "fn": 37205,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.28916947250280584,
+          "sensibilidad": 0.3565041423802688,
+          "dice": 0.3193257782907426,
+          "iou": 0.18999861732036688
+        },
+        "consenso_libre": {
+          "tp": 37045,
+          "fp": 76955,
+          "fn": 20772,
+          "recuperados": 42720,
+          "recuperados_anotados": 16433,
+          "recuperados_fuera_referencia": 26287,
+          "precision": 0.3249561403508772,
+          "sensibilidad": 0.6407285054568725,
+          "dice": 0.4312146062380323,
+          "iou": 0.2748716350577271
+        },
+        "consenso_conectado": {
+          "tp": 37045,
+          "fp": 76795,
+          "fn": 20772,
+          "recuperados": 42560,
+          "recuperados_anotados": 16433,
+          "recuperados_fuera_referencia": 26127,
+          "precision": 0.32541286015460297,
+          "sensibilidad": 0.6407285054568725,
+          "dice": 0.4316165376302743,
+          "iou": 0.27519834784417435
+        }
+      }
+    },
+    {
+      "imagen": "db903eda-1eba6db2-8449-4040-b93d-3a69b30070ff_B3_02_05_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 31061,
+          "fp": 12459,
+          "fn": 10854,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.713717830882353,
+          "sensibilidad": 0.7410473577478229,
+          "dice": 0.7271258851758647,
+          "iou": 0.5712472873064333
+        },
+        "consenso_libre": {
+          "tp": 32358,
+          "fp": 19914,
+          "fn": 9557,
+          "recuperados": 8752,
+          "recuperados_anotados": 1297,
+          "recuperados_fuera_referencia": 7455,
+          "precision": 0.6190312213039486,
+          "sensibilidad": 0.7719909340331623,
+          "dice": 0.6871011923089174,
+          "iou": 0.5233466496304323
+        },
+        "consenso_conectado": {
+          "tp": 32358,
+          "fp": 19562,
+          "fn": 9557,
+          "recuperados": 8400,
+          "recuperados_anotados": 1297,
+          "recuperados_fuera_referencia": 7103,
+          "precision": 0.6232280431432974,
+          "sensibilidad": 0.7719909340331623,
+          "dice": 0.68967869131987,
+          "iou": 0.5263431852562747
+        }
+      }
+    },
+    {
+      "imagen": "dea92737-1eba6db2-8449-4040-b93d-3a69b30070ff_A3_03_04_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 33701,
+          "fp": 10139,
+          "fn": 34221,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.768727189781022,
+          "sensibilidad": 0.4961720797385236,
+          "dice": 0.6030851273241352,
+          "iou": 0.4317264703244898
+        },
+        "consenso_libre": {
+          "tp": 38433,
+          "fp": 17791,
+          "fn": 29489,
+          "recuperados": 12384,
+          "recuperados_anotados": 4732,
+          "recuperados_fuera_referencia": 7652,
+          "precision": 0.6835692942515652,
+          "sensibilidad": 0.565840228497394,
+          "dice": 0.6191580880576096,
+          "iou": 0.44839172587588816
+        },
+        "consenso_conectado": {
+          "tp": 36652,
+          "fp": 12708,
+          "fn": 31270,
+          "recuperados": 5520,
+          "recuperados_anotados": 2951,
+          "recuperados_fuera_referencia": 2569,
+          "precision": 0.7425445705024312,
+          "sensibilidad": 0.5396189747062807,
+          "dice": 0.6250234477583942,
+          "iou": 0.45457025920873123
+        }
+      }
+    },
+    {
+      "imagen": "e3f02330-1eba6db2-8449-4040-b93d-3a69b30070ff_A3_03_07_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 13707,
+          "fp": 12469,
+          "fn": 31636,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.5236476161369193,
+          "sensibilidad": 0.3022958339765785,
+          "dice": 0.38331072861757015,
+          "iou": 0.23709610461495884
+        },
+        "consenso_libre": {
+          "tp": 21840,
+          "fp": 16288,
+          "fn": 23503,
+          "recuperados": 11952,
+          "recuperados_anotados": 8133,
+          "recuperados_fuera_referencia": 3819,
+          "precision": 0.5728073856483424,
+          "sensibilidad": 0.48166199854442804,
+          "dice": 0.5232955158078854,
+          "iou": 0.3543671204426344
+        },
+        "consenso_conectado": {
+          "tp": 18635,
+          "fp": 15333,
+          "fn": 26708,
+          "recuperados": 7792,
+          "recuperados_anotados": 4928,
+          "recuperados_fuera_referencia": 2864,
+          "precision": 0.5486045690061234,
+          "sensibilidad": 0.4109785413404495,
+          "dice": 0.46992220499048054,
+          "iou": 0.3071230799657196
+        }
+      }
+    },
+    {
+      "imagen": "e58e1182-2ab5ac69-bc0f-4173-a326-cc1fecc40538_A2_03_06_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 21759,
+          "fp": 12737,
+          "fn": 1588,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.6307687847866419,
+          "sensibilidad": 0.9319826958495738,
+          "dice": 0.7523468699756237,
+          "iou": 0.6030096441636182
+        },
+        "consenso_libre": {
+          "tp": 21998,
+          "fp": 21522,
+          "fn": 1349,
+          "recuperados": 9024,
+          "recuperados_anotados": 239,
+          "recuperados_fuera_referencia": 8785,
+          "precision": 0.50546875,
+          "sensibilidad": 0.942219557116546,
+          "dice": 0.6579628217207292,
+          "iou": 0.49027167977891195
+        },
+        "consenso_conectado": {
+          "tp": 21998,
+          "fp": 15522,
+          "fn": 1349,
+          "recuperados": 3024,
+          "recuperados_anotados": 239,
+          "recuperados_fuera_referencia": 2785,
+          "precision": 0.5863006396588486,
+          "sensibilidad": 0.942219557116546,
+          "dice": 0.7228218903510933,
+          "iou": 0.5659523013198179
+        }
+      }
+    },
+    {
+      "imagen": "ea922c5c-1eba6db2-8449-4040-b93d-3a69b30070ff_B3_04_06_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 19465,
+          "fp": 14199,
+          "fn": 30943,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.5782141159695817,
+          "sensibilidad": 0.3861490239644501,
+          "dice": 0.4630554762584451,
+          "iou": 0.3012831426935162
+        },
+        "consenso_libre": {
+          "tp": 23872,
+          "fp": 25488,
+          "fn": 26536,
+          "recuperados": 15696,
+          "recuperados_anotados": 4407,
+          "recuperados_fuera_referencia": 11289,
+          "precision": 0.48363047001620746,
+          "sensibilidad": 0.4735756229169973,
+          "dice": 0.4785502365487932,
+          "iou": 0.31453568040476443
+        },
+        "consenso_conectado": {
+          "tp": 23872,
+          "fp": 19040,
+          "fn": 26536,
+          "recuperados": 9248,
+          "recuperados_anotados": 4407,
+          "recuperados_fuera_referencia": 4841,
+          "precision": 0.5563012677106637,
+          "sensibilidad": 0.4735756229169973,
+          "dice": 0.5116159451350193,
+          "iou": 0.34373920055293167
+        }
+      }
+    },
+    {
+      "imagen": "f59e843f-d58ccaa3-12bd-4a58-ac75-6c90482cc329_A2_03_05_Best.png",
+      "resultados": {
+        "e23_original": {
+          "tp": 31242,
+          "fp": 39974,
+          "fn": 14888,
+          "recuperados": 0,
+          "recuperados_anotados": 0,
+          "recuperados_fuera_referencia": 0,
+          "precision": 0.4386935520107841,
+          "sensibilidad": 0.6772599176241058,
+          "dice": 0.5324766076389481,
+          "iou": 0.36284028616556724
+        },
+        "consenso_libre": {
+          "tp": 37161,
+          "fp": 56807,
+          "fn": 8969,
+          "recuperados": 22752,
+          "recuperados_anotados": 5919,
+          "recuperados_fuera_referencia": 16833,
+          "precision": 0.39546441341733357,
+          "sensibilidad": 0.8055712117927596,
+          "dice": 0.5305000785164671,
+          "iou": 0.3610072180071306
+        },
+        "consenso_conectado": {
+          "tp": 37161,
+          "fp": 56807,
+          "fn": 8969,
+          "recuperados": 22752,
+          "recuperados_anotados": 5919,
+          "recuperados_fuera_referencia": 16833,
+          "precision": 0.39546441341733357,
+          "sensibilidad": 0.8055712117927596,
+          "dice": 0.5305000785164671,
+          "iou": 0.3610072180071306
+        }
+      }
+    }
+  ]
+}

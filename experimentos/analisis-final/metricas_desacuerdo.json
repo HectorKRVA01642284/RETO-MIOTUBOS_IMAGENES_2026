@@ -1,0 +1,47 @@
+{
+  "imagenes": 42,
+  "umbral": 0.5699999928474426,
+  "alpha_swin": 0.5,
+  "resultados": {
+    "unet": {
+      "tp": 1546712,
+      "fp": 2678648,
+      "fn": 441715,
+      "precision": 0.3660544900316186,
+      "sensibilidad": 0.7778570699351799,
+      "dice": 0.4978323202903479,
+      "iou": 0.33140928740163805
+    },
+    "resnet18": {
+      "tp": 1436134,
+      "fp": 1685610,
+      "fn": 552293,
+      "precision": 0.46004220717650135,
+      "sensibilidad": 0.7222462780881571,
+      "dice": 0.5620688622748632,
+      "iou": 0.3908871903032005
+    },
+    "swin": {
+      "tp": 1234765,
+      "fp": 888643,
+      "fn": 753662,
+      "precision": 0.581501529616541,
+      "sensibilidad": 0.620975776329732,
+      "dice": 0.6005907338207881,
+      "iou": 0.42917447264056835
+    },
+    "ensemble": {
+      "tp": 1276175,
+      "fp": 898769,
+      "fn": 712252,
+      "precision": 0.5867622338782056,
+      "sensibilidad": 0.6418012831248017,
+      "dice": 0.6130488971556942,
+      "iou": 0.4420119035908889
+    }
+  },
+  "positivos_anotados_descartados": 423965,
+  "positivos_fuera_referencia_suprimidos": 2280563,
+  "pixeles_con_desacuerdo": 3233296,
+  "diferencias_con_inferencia_previa": 0
+}

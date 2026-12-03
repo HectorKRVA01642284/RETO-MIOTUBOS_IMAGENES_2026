@@ -1,0 +1,271 @@
+{
+  "modelo": "E23",
+  "particion": "validacion",
+  "referencia": "PNG",
+  "imagenes": 42,
+  "pixeles": {
+    "tp": 1276175,
+    "fp": 898769,
+    "fn": 712252
+  },
+  "metricas_micro": {
+    "precision": 0.5867622338782056,
+    "sensibilidad": 0.6418012831248017,
+    "dice": 0.6130488971556942,
+    "iou": 0.4420119035908889
+  },
+  "resultados_por_imagen": [
+    {
+      "imagen": "047e5b0e-1eba6db2-8449-4040-b93d-3a69b30070ff_A3_05_05_Best.png",
+      "tp": 25397,
+      "fp": 25595,
+      "fn": 30309
+    },
+    {
+      "imagen": "1507ad63-d58ccaa3-12bd-4a58-ac75-6c90482cc329_A2_02_05_Best.png",
+      "tp": 38042,
+      "fp": 18678,
+      "fn": 5335
+    },
+    {
+      "imagen": "1c2ebfc5-d62536a3-1443-496e-a189-0c39acfa33eb_B2_02_02_Best.png",
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "imagen": "21d44027-1eba6db2-8449-4040-b93d-3a69b30070ff_A3_04_06_Best.png",
+      "tp": 69476,
+      "fp": 26460,
+      "fn": 71152
+    },
+    {
+      "imagen": "2431c34b-2ab5ac69-bc0f-4173-a326-cc1fecc40538_A2_02_04_Best.png",
+      "tp": 68815,
+      "fp": 34833,
+      "fn": 35246
+    },
+    {
+      "imagen": "341a9fed-30099d5a-1025-45ed-8700-536dea0ebb9c_A2_03_06_Best.png",
+      "tp": 22803,
+      "fp": 10045,
+      "fn": 1411
+    },
+    {
+      "imagen": "352e3276-d62536a3-1443-496e-a189-0c39acfa33eb_B2_03_03_Best.png",
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "imagen": "3aebb32e-1eba6db2-8449-4040-b93d-3a69b30070ff_B3_03_02_Best.png",
+      "tp": 15056,
+      "fp": 18848,
+      "fn": 30014
+    },
+    {
+      "imagen": "3f085ddc-30099d5a-1025-45ed-8700-536dea0ebb9c_A2_03_05_Best.png",
+      "tp": 86856,
+      "fp": 25800,
+      "fn": 14667
+    },
+    {
+      "imagen": "421715f2-d58ccaa3-12bd-4a58-ac75-6c90482cc329_A2_03_03_Best.png",
+      "tp": 33517,
+      "fp": 33027,
+      "fn": 5460
+    },
+    {
+      "imagen": "4781fa30-30099d5a-1025-45ed-8700-536dea0ebb9c_A2_02_04_Best.png",
+      "tp": 14091,
+      "fp": 5973,
+      "fn": 5088
+    },
+    {
+      "imagen": "493e7d1a-d58ccaa3-12bd-4a58-ac75-6c90482cc329_A2_04_04_Best.png",
+      "tp": 18032,
+      "fp": 8528,
+      "fn": 33395
+    },
+    {
+      "imagen": "52f898da-d58ccaa3-12bd-4a58-ac75-6c90482cc329_A2_03_04_Best.png",
+      "tp": 37158,
+      "fp": 41002,
+      "fn": 6272
+    },
+    {
+      "imagen": "581ce914-30099d5a-1025-45ed-8700-536dea0ebb9c_A2_02_05_Best.png",
+      "tp": 111442,
+      "fp": 39982,
+      "fn": 28182
+    },
+    {
+      "imagen": "583f02df-30099d5a-1025-45ed-8700-536dea0ebb9c_A2_04_04_Best.png",
+      "tp": 25762,
+      "fp": 17998,
+      "fn": 9633
+    },
+    {
+      "imagen": "6713e5a9-d58ccaa3-12bd-4a58-ac75-6c90482cc329_A2_02_06_Best.png",
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "imagen": "6bfa4a27-2ab5ac69-bc0f-4173-a326-cc1fecc40538_A2_02_06_Best.png",
+      "tp": 27255,
+      "fp": 5369,
+      "fn": 9902
+    },
+    {
+      "imagen": "6f74ff9a-1eba6db2-8449-4040-b93d-3a69b30070ff_B3_02_04_Best.png",
+      "tp": 62561,
+      "fp": 28735,
+      "fn": 26233
+    },
+    {
+      "imagen": "733546d9-d62536a3-1443-496e-a189-0c39acfa33eb_B2_04_05_Best.png",
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "imagen": "747a691b-d62536a3-1443-496e-a189-0c39acfa33eb_B2_02_05_Best.png",
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "imagen": "75803e92-1eba6db2-8449-4040-b93d-3a69b30070ff_B3_03_06_Best.png",
+      "tp": 30711,
+      "fp": 16441,
+      "fn": 4420
+    },
+    {
+      "imagen": "7b06026e-d58ccaa3-12bd-4a58-ac75-6c90482cc329_A2_04_03_Best.png",
+      "tp": 11482,
+      "fp": 14966,
+      "fn": 1586
+    },
+    {
+      "imagen": "80225825-2ab5ac69-bc0f-4173-a326-cc1fecc40538_A2_03_05_Best.png",
+      "tp": 90688,
+      "fp": 67792,
+      "fn": 62345
+    },
+    {
+      "imagen": "8a619b51-1eba6db2-8449-4040-b93d-3a69b30070ff_A3_02_06_Best.png",
+      "tp": 38762,
+      "fp": 26150,
+      "fn": 28823
+    },
+    {
+      "imagen": "9da2cb2b-30099d5a-1025-45ed-8700-536dea0ebb9c_A2_03_04_Best.png",
+      "tp": 27145,
+      "fp": 37063,
+      "fn": 11566
+    },
+    {
+      "imagen": "a74f0d54-30099d5a-1025-45ed-8700-536dea0ebb9c_A2_02_06_Best.png",
+      "tp": 12865,
+      "fp": 2303,
+      "fn": 1398
+    },
+    {
+      "imagen": "ab885840-2ab5ac69-bc0f-4173-a326-cc1fecc40538_A2_02_05_Best.png",
+      "tp": 74308,
+      "fp": 72860,
+      "fn": 52019
+    },
+    {
+      "imagen": "ab89c0e5-1eba6db2-8449-4040-b93d-3a69b30070ff_B3_03_04_Best.png",
+      "tp": 19556,
+      "fp": 11836,
+      "fn": 10231
+    },
+    {
+      "imagen": "b223a2fc-2ab5ac69-bc0f-4173-a326-cc1fecc40538_A2_04_04_Best.png",
+      "tp": 20363,
+      "fp": 53397,
+      "fn": 6851
+    },
+    {
+      "imagen": "bc08d8b8-30099d5a-1025-45ed-8700-536dea0ebb9c_A2_03_03_Best.png",
+      "tp": 25104,
+      "fp": 39984,
+      "fn": 9709
+    },
+    {
+      "imagen": "c0b12386-2ab5ac69-bc0f-4173-a326-cc1fecc40538_A2_03_04_Best.png",
+      "tp": 53180,
+      "fp": 20132,
+      "fn": 29470
+    },
+    {
+      "imagen": "c67cf0c2-2ab5ac69-bc0f-4173-a326-cc1fecc40538_A2_02_03_Best.png",
+      "tp": 1307,
+      "fp": 229,
+      "fn": 690
+    },
+    {
+      "imagen": "c89fec27-2ab5ac69-bc0f-4173-a326-cc1fecc40538_A2_04_05_Best.png",
+      "tp": 6340,
+      "fp": 10236,
+      "fn": 849
+    },
+    {
+      "imagen": "d03bf397-1eba6db2-8449-4040-b93d-3a69b30070ff_B3_02_03_Best.png",
+      "tp": 20165,
+      "fp": 20315,
+      "fn": 10293
+    },
+    {
+      "imagen": "d371b235-1eba6db2-8449-4040-b93d-3a69b30070ff_A3_04_03_Best.png",
+      "tp": 16389,
+      "fp": 11547,
+      "fn": 8368
+    },
+    {
+      "imagen": "d5b1620e-2ab5ac69-bc0f-4173-a326-cc1fecc40538_A2_03_03_Best.png",
+      "tp": 20612,
+      "fp": 50668,
+      "fn": 37205
+    },
+    {
+      "imagen": "db903eda-1eba6db2-8449-4040-b93d-3a69b30070ff_B3_02_05_Best.png",
+      "tp": 31061,
+      "fp": 12459,
+      "fn": 10854
+    },
+    {
+      "imagen": "dea92737-1eba6db2-8449-4040-b93d-3a69b30070ff_A3_03_04_Best.png",
+      "tp": 33701,
+      "fp": 10139,
+      "fn": 34221
+    },
+    {
+      "imagen": "e3f02330-1eba6db2-8449-4040-b93d-3a69b30070ff_A3_03_07_Best.png",
+      "tp": 13707,
+      "fp": 12469,
+      "fn": 31636
+    },
+    {
+      "imagen": "e58e1182-2ab5ac69-bc0f-4173-a326-cc1fecc40538_A2_03_06_Best.png",
+      "tp": 21759,
+      "fp": 12737,
+      "fn": 1588
+    },
+    {
+      "imagen": "ea922c5c-1eba6db2-8449-4040-b93d-3a69b30070ff_B3_04_06_Best.png",
+      "tp": 19465,
+      "fp": 14199,
+      "fn": 30943
+    },
+    {
+      "imagen": "f59e843f-d58ccaa3-12bd-4a58-ac75-6c90482cc329_A2_03_05_Best.png",
+      "tp": 31242,
+      "fp": 39974,
+      "fn": 14888
+    }
+  ]
+}
