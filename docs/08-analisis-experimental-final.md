@@ -149,7 +149,9 @@ La cobertura predicha no equivale a la cobertura biológica real. Las máscaras 
 
 ## 8. Reproducibilidad y evidencias
 
-Para repetir la inferencia y el análisis, usa Python 3.12 en un entorno virtual. Consulta el [acceso institucional a los datos](../README.md#acceso-a-los-datasets). Coloca la carpeta que contiene directamente `images/` y `masks_png/` en `datasets/vt/`, y los PNG del conjunto extendido en `datasets/subset_10GB/`. Ejecuta desde la raíz del repositorio:
+El [README](../README.md#reproducir-el-análisis-completo) reúne la instalación y los comandos del ejecutor. Los pasos individuales se documentan aquí para inspeccionar o repetir cada etapa.
+
+Para repetir la inferencia y el análisis, usa Python 3.12 en un entorno virtual. Consulta el [acceso institucional a los datos](../README.md#reproducir-el-análisis-completo). Coloca la carpeta que contiene directamente `images/` y `masks_png/` en `datasets/vt/`, y los PNG del conjunto extendido en `datasets/subset_10GB/`. Ejecuta desde la raíz del repositorio:
 
 ```bash
 python -m pip install -r requirements-analisis.txt

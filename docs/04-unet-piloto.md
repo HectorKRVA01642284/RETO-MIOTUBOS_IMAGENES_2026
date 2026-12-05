@@ -1,5 +1,7 @@
 # 04 · U-Net del piloto
 
+> Para ejecutar los comandos del piloto, usa la [instantánea histórica del código](https://github.com/HectorKRVA01642284/RETO-MIOTUBOS_IMAGENES_2026/tree/70ac9ac).
+
 El modelo usa las 196 parejas de entrenamiento y 42 de validación de la [partición provisional](02-particion-piloto.md). La prueba queda reservada para la comparación final.
 
 La U-Net tiene tres escalas de reducción y conexiones entre el codificador y el decodificador. Recibe un canal en escala de grises y produce un valor por píxel que se convierte en probabilidad con una sigmoide. Las imágenes se reducen a 648 × 486, la misma cuadrícula que usa la referencia clásica. Las máscaras para entrenamiento se reducen con vecino más cercano. Las métricas de validación se calculan a resolución original al contar qué píxeles cubre cada bloque predicho de 4 × 4.

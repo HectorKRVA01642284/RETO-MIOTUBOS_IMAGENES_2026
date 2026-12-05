@@ -1,5 +1,7 @@
 # 05 · Comparación en prueba reservada
 
+> Para ejecutar los comandos del piloto, usa la [instantánea histórica del código](https://github.com/HectorKRVA01642284/RETO-MIOTUBOS_IMAGENES_2026/tree/70ac9ac).
+
 Se evaluaron las 42 imágenes de `particiones/piloto/prueba.txt` con los ajustes fijados en validación. La línea clásica usa contraste local, Otsu × 0.9 y apertura y cierre de 3 × 3. La U-Net usa los pesos de la época 11 y umbral 0.80. Cada predicción a 648 × 486 se compara con la máscara de referencia a 2592 × 1944 mediante el conteo exacto de los bloques de 4 × 4 que cubre.
 
 | Métrica de prueba | Línea clásica | U-Net |

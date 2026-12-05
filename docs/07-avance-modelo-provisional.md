@@ -31,7 +31,7 @@ YOLO aquí significa el **formato de las anotaciones originales**, no que este m
 
 ## Uso y evidencia
 
-El [perfil publicado](../configuracion/modelo-provisional.json) identifica exactamente el checkpoint y sus métricas. La [presentación de dos diapositivas](../presentaciones/Avance_modelo_provisional.pptx) resume los avances e incluye notas para exponerlos.
+El [perfil publicado](../configuracion/modelo-provisional.json) identifica exactamente el checkpoint y sus métricas. La [presentación de dos diapositivas](https://github.com/HectorKRVA01642284/RETO-MIOTUBOS_IMAGENES_2026/blob/70ac9ac/presentaciones/Avance_modelo_provisional.pptx) resume los avances e incluye notas para exponerlos.
 
 Los registros seleccionados contienen [conteos globales](../experimentos/E23-globales.json), [verificación y cobertura](../experimentos/E23-verificacion.json) y [comparación de referencias](../experimentos/E29-versiones.json). Algunas rutas y hashes de esos registros apuntan al archivo histórico local de la campaña; se conservan como procedencia, no como archivos adicionales obligatorios para inferencia.
 

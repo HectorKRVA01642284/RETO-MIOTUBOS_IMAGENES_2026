@@ -1,5 +1,7 @@
 # 06 · Prueba de escala con subset_10GB
 
+> Para ejecutar los comandos del piloto, usa la [instantánea histórica del código](https://github.com/HectorKRVA01642284/RETO-MIOTUBOS_IMAGENES_2026/tree/70ac9ac).
+
 Se procesaron los 3,113 PNG en escala de grises de 2592 × 1944 registrados en el manifiesto. Los PNG ocupan 10.00 GB decimales. Se usaron los pesos de la época 11 y el umbral 0.80 fijados en validación, con la misma huella SHA-256 de la prueba etiquetada.
 
 | Medición en una corrida | Resultado |
