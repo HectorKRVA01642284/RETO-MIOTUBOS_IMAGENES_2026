@@ -34,7 +34,7 @@ La reproducción obtuvo 1,276,175 verdaderos positivos (TP), 898,769 falsos posi
 - Dice = 2TP / (2TP + FP + FN).
 - IoU = TP / (TP + FP + FN).
 
-Las diferencias absolutas frente a la ejecución original son inferiores a 0.00001 en las cuatro métricas expresadas como proporciones. Esto respalda la reproducibilidad de la inferencia y evaluación del checkpoint, no la del entrenamiento completo. No se determinó la causa exacta de las pequeñas diferencias numéricas.
+La exportación original se verificó con lote 2 y esta reproducción utilizó el exportador portátil con lote 1. Las diferencias absolutas frente a la ejecución original son inferiores a 0.00001 en las cuatro métricas expresadas como proporciones. Esto respalda la reproducibilidad de la inferencia y evaluación del checkpoint, no la del entrenamiento completo. No se determinó la causa exacta de las pequeñas diferencias numéricas.
 
 El exportador procesó las 42 imágenes en 5.644 s (7.44 imágenes/s). El tiempo incluye lectura, procesamiento, escritura y cálculo del hash del checkpoint, pero excluye la carga inicial del modelo.
 
@@ -149,22 +149,34 @@ La cobertura predicha no equivale a la cobertura biológica real. Las máscaras 
 
 ## 8. Reproducibilidad y evidencias
 
-Los scripts de análisis se incorporaron a la rama `elisheba` del repositorio. Los datasets, pesos y resultados voluminosos permanecen fuera del control de versiones.
+Para repetir la inferencia y el análisis, usa Python 3.12 en un entorno virtual. Consulta el [acceso institucional a los datos](../README.md#acceso-a-los-datasets). Coloca la carpeta que contiene directamente `images/` y `masks_png/` en `datasets/vt/`, y los PNG del conjunto extendido en `datasets/subset_10GB/`. Ejecuta desde la raíz del repositorio:
 
-Desde la raíz del repositorio, con el entorno virtual activo y los datos y checkpoint disponibles, ejecutar en orden:
-
-```powershell
+```bash
+python -m pip install -r requirements-analisis.txt
+python descargar_modelo.py
+python preparar_validacion_e23.py
 python predecir_checkpoint.py modelos/miotubos-e23-provisional.pt resultados/entrada_validacion resultados/e23_validacion
 python evaluar_e23_validacion.py
-python analisis_visual_e23.py
 python analizar_desacuerdo_e23.py
-python visualizar_desacuerdo_e23.py
 python experimento_consenso_e23.py
+```
+
+Para recrear los paneles visuales iniciales y los 42 paneles de desacuerdo:
+
+```bash
+python predecir_checkpoint.py modelos/miotubos-e23-provisional.pt datasets/vt/images resultados/primera_inferencia --limite 3
+python analisis_visual_e23.py
+python visualizar_desacuerdo_e23.py
+```
+
+Para la prueba de escala y el análisis de cobertura:
+
+```bash
 python predecir_checkpoint.py modelos/miotubos-e23-provisional.pt datasets/subset_10GB resultados/e23_subset_10GB
 python analizar_subset_e23.py
 ```
 
-Antes del primer comando, preparar `resultados/entrada_validacion` con las 42 imágenes PNG de `datasets/vt/images` enumeradas en `particiones/piloto/validacion.txt`. El conjunto extendido debe estar descomprimido en la ruta indicada. Los scripts utilizan las dependencias del modelo y las bibliotecas NumPy, Pillow, SciPy y Matplotlib.
+Los resultados publicados se encuentran en [experimentos/analisis-final](../experimentos/analisis-final/). Los datasets, el checkpoint y las salidas generadas permanecen fuera de Git. Los paneles de desacuerdo quedan como salidas locales opcionales.
 
 | Evidencia | Ruta relativa |
 |---|---|

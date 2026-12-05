@@ -5,6 +5,7 @@
 *.zip
 *.png
 !/docs/figuras/curvas-unet.png
+!/experimentos/analisis-final/*.png
 *.tif
 *.tiff
 *.pt

@@ -1,0 +1,3 @@
+-r requirements-modelo.txt
+scipy==1.17.0
+matplotlib==3.10.8
